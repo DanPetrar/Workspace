@@ -4,9 +4,10 @@ Topic of the second Futro S940: an isolated lab to try Claude features and web a
 
 | Machine | Role | Status | IP | Notes |
 |---------|------|--------|-----|-------|
-| sandbox | isolated lab (Proxmox idea, not decided) | prepared by the owner, not yet seen by Claude | unknown | Fujitsu Futro S940, 16 GB RAM, 256 GB SSD. Name chosen by the owner 2026-11-17. Hostname `sandbox`. MAC unknown: find it by MAC when it is on the network, never by an assumed IP. Nothing installed or changed on it. |
+| sandbox | isolated lab (Proxmox VE 9.3.1 installed by the owner) | install verification in progress (P0 done, next P0.4), `Doc/proxmox-verify-20261206.md` | 192.168.20.221 (static, router reservation by MAC; owner 2026-12-06) | Fujitsu Futro S940, 16 GB RAM, two 256 GB SSDs. Hostname `sandbox`. MAC 4c:52:62:a6:2c:a8 (vmbr0, owner 2026-12-06). Web `https://192.168.20.221:8006`. |
 
 ## Documents
+- Install verification 2026-12-06 (status and next step at its end): `Doc/proxmox-verify-20261206.md`.
 - Session close 2026-11-14: `Doc/second-futro-2026-11-14-close.md` (state, open items 1-4).
 - Fable part 1 (3 usages, 2 to avoid): `Doc/second-futro-usage-fable-20261114.md`.
 - Fable part 2 (isolated lab, 11 steps, one check each): `Doc/second-futro-usage-fable-20261114-part2.md`. Nothing in it was run.
